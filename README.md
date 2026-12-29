@@ -43,7 +43,7 @@ flowchart LR
 
 <!-- releases:start -->
 <p>
-<a href="https://github.com/RobertDeRose/nixstasis/releases/tag/v0.5.2"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/nixstasis-dark-a69b3339.svg"><img alt="nixstasis v0.5.2, released Dec 27, 2026" src="cards/nixstasis-light-684346ca.svg" width="400"></picture></a>
+<a href="https://github.com/RobertDeRose/nixstasis/releases/tag/v0.6.0"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/nixstasis-dark-bfc85d70.svg"><img alt="nixstasis v0.6.0, released Dec 28, 2026" src="cards/nixstasis-light-968fff17.svg" width="400"></picture></a>
 <a href="https://github.com/RobertDeRose/nix-hex-box/releases/tag/v1.3.1"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/nix-hex-box-dark-3a3f58c4.svg"><img alt="nix-hex-box v1.3.1, released Dec 22, 2026" src="cards/nix-hex-box-light-1c4c17e0.svg" width="400"></picture></a>
 <a href="https://github.com/RobertDeRose/container-krun-runtime/releases/tag/v0.9.2"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/container-krun-runtime-dark-0e6e4c61.svg"><img alt="container-krun-runtime v0.9.2, released Oct 29, 2026" src="cards/container-krun-runtime-light-8a0c567a.svg" width="400"></picture></a>
 <a href="https://github.com/RobertDeRose/atomixos/releases/tag/v0.1.0"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/atomixos-dark-4208776d.svg"><img alt="atomixos v0.1.0, released Oct 29, 2026" src="cards/atomixos-light-67de978a.svg" width="400"></picture></a>
